@@ -10,7 +10,7 @@ import time
 import os
 
 # ================= CONFIGURACIÓN =================
-ruta_guardado = r"D:\MASTER ANÁLISIS DE DATOS\3.PROGRAMACION CON PYTHON\WEB SCRAPING\DIA"
+ruta_guardado = r"[ESTABLECER RUTA DE GUARDADO]"
 os.makedirs(ruta_guardado, exist_ok=True)
 
 options = Options()
