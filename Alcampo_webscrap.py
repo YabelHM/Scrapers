@@ -157,7 +157,7 @@ def scroll_y_extraer(driver, categoria, data_dict, max_scrolls=300, pausa=0.6):
 # ================= EJECUCIÓN =================
 try:
     for cat in categorias:
-        print(f"\n🚀 Scraping → {cat['nombre']}")
+        print(f"\n Scraping → {cat['nombre']}")
         driver.get(cat['url'])
         time.sleep(5)
 
@@ -170,7 +170,7 @@ try:
         data.extend(productos_categoria.values())
 
 except Exception as e:
-    print(f"❌ Error: {e}")
+    print(f" Error: {e}")
 finally:
     driver.quit()
 
@@ -184,8 +184,8 @@ print("="*80)
 
 if not df.empty:
     df.to_csv(csv_path, index=False, encoding="utf-8-sig")
-    print(f"✅ Archivo guardado: {csv_filename}")
-    print(f"✅ Ruta: {csv_path}")
+    print(f" Archivo guardado: {csv_filename}")
+    print(f" Ruta: {csv_path}")
     print(df.head(10))
 else:
-    print(" ❌ No se extrajeron productos")
+    print("  No se extrajeron productos")
